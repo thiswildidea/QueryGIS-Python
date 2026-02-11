@@ -1,0 +1,34 @@
+[tool.poetry]
+name = "querygis"
+version = "0.1.0"
+description = "PostgreSQL Web Service for querying and processing GIS data"
+package-mode = true
+authors = ["yyw <314984468@qq.com>"]
+readme = "README.md"
+packages = [{ include = "querygis" }]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+sanic = "^24.6.0"
+sqlalchemy = "^2.0.31"
+aiomysql = "^0.2.0"
+requests = "^2.32.3"
+redis = "^5.0.7"
+duckdb = "^1.0.0"
+python-dotenv = "^1.0.1"
+pandas = "^2.2.0"
+
+[[tool.poetry.source]]
+name = "tsinghua"
+url = "https://pypi.tuna.tsinghua.edu.cn/simple/"
+priority = "primary"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+# 格式化代码插件
+[tool.black]
+line-length = 88
+include = '\.pyi?$'
+exclude = '''/(\.git|\.hg|\.mypy_cache|\.tox|\.venv|_build|buck-out|build|dist)/'''

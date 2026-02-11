@@ -1,0 +1,47 @@
+
+# 使用官方Python基础镜像
+# base image
+# 推荐使用最新的 Python 3.14.2 稳定版本
+FROM python:3.14.2-slim-bookworm AS base
+
+ARG HTTP_PROXY
+ARG HTTPS_PROXY
+ENV HTTP_PROXY=$HTTP_PROXY
+ENV HTTPS_PROXY=$HTTPS_PROXY
+
+# 设置工作目录
+WORKDIR /app
+
+# 复制当前目录的内容到容器中的/app目录
+COPY . /app
+
+# 安装Poetry
+ENV POETRY_VERSION=1.8.3
+
+RUN pip install poetry==${POETRY_VERSION}
+
+# 将 Poetry 安装路径添加到环境变量
+ENV PATH="${PATH}:/root/.local/bin"
+
+# 配置清华PyPI镜像
+RUN poetry source add --priority=primary mirrors https://pypi.tuna.tsinghua.edu.cn/simple/
+
+# 安装依赖
+RUN poetry lock --no-update
+
+# 这里使用系统默认的python环境
+RUN poetry env use system
+
+# 安装依赖
+RUN poetry install --no-root
+
+# 在构建完成后，移除代理环境变量
+RUN unset HTTP_PROXY HTTPS_PROXY
+
+# 暴露端口
+EXPOSE 8080
+
+# 运行命令 source命令激活相应的虚拟环境
+# CMD ["python3", "serv.py"]
+# CMD ["/bin/bash", "-c", "unset http_proxy; unset https_proxy; unset no_proxy; source $(poetry env info --path)/bin/activate && python3 serv.py"]
+CMD ["/bin/bash", "-c", "source $(poetry env info --path)/bin/activate && python3 main.py"]

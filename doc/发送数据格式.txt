@@ -1,0 +1,4 @@
+{"thoughts":"用户想要查询徐汇区的犯罪记录。我们将从view_alarm_detail表中筛选出案发地点包含‘徐汇区’的数据，并按所属分局进行分组统计。由于问题没有具体要求数据展示方式，我们选择响应表格的方式来呈现结果。",
+"sql":"SELECT t.name ,st_asgeojson(t.geom) FROM district t  where t.name LIKE '%徐汇区%' LIMIT 50;",
+"type":"response_table",
+"status":"0"}

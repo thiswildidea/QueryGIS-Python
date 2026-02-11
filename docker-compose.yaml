@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres-postgis:1.0
+    container_name: postgres-postgis
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=123qweasdzxc
+      - POSTGRES_DB=shdata
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "shdata"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+      - sanic-network
+
+  sanic-app:
+    image: sanic-web:1.0
+    container_name: sanic-web
+    ports:
+      - "8080:8080"
+    environment:
+      - ENV=test
+      - DBUSER=postgres
+      - DBPASSWORD=123qweasdzxc
+      - DBDATABASE=shdata
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - sanic-network
+    volumes:
+      - .:/app
+
+networks:
+  sanic-network:
+    driver: bridge
+
+volumes:
+  postgres-data:
+    driver: local
