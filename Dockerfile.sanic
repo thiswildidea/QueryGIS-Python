@@ -39,7 +39,7 @@ RUN poetry install --no-root
 RUN unset HTTP_PROXY HTTPS_PROXY
 
 # 暴露端口
-EXPOSE 8080
+EXPOSE 8081
 
 # 运行命令 source命令激活相应的虚拟环境
 # CMD ["python3", "serv.py"]
