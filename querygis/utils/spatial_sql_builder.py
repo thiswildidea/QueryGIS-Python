@@ -27,10 +27,10 @@ def construct_spatial_sql(table_name, query_type, condition_name):
     
     # 构建SQL语句
     if query_type == "数据":
-        return f"SELECT t.name, st_asgeojson(t.geom) FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
+        return f"SELECT t.name, st_asgeojson(t.geom) as geometry FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
     elif query_type == "面积":
-        return f"SELECT t.name, st_area(t.geom) FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
+        return f"SELECT t.name, st_area(t.geom) as area FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
     elif query_type == "中心点":
-        return f"SELECT t.name, st_astext(ST_Centroid(t.geom)) FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
+        return f"SELECT t.name, st_astext(ST_Centroid(t.geom)) as centroid FROM {table_name} t WHERE t.name LIKE '%{condition_name}%' LIMIT 10;"
     else:
         raise ValueError("Invalid query type")
