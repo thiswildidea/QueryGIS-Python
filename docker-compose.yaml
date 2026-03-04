@@ -21,8 +21,8 @@ services:
       - sanic-network
 
   sanic-app:
-    image: sanic-web:1.0
-    container_name: sanic-web
+    image: querygis:1.0
+    container_name: querygis
     ports:
       - "8081:8081"
     environment:
