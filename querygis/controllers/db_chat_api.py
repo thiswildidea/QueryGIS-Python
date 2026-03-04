@@ -3,6 +3,7 @@ import logging
 from sanic import Blueprint, request
 
 from querygis.services.text2_sql_service import exe_sql_query
+from querygis.services.simple_sql_service import execute_simple_sql_query
 from querygis.common.exception import MyException
 from querygis.constants.code_enum import SysCodeEnum
 from querygis.common.res_decorator import async_json_resp
@@ -57,7 +58,7 @@ async def execute_sql(req: request.Request):
         else:
             logging.info(f"SQL query: {sql}")
 
-        result = await exe_sql_query(sql)
+        result = await execute_simple_sql_query(sql)
         return result
     except Exception as e:
         logging.error(f"Error executing SQL: {e}")
