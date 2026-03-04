@@ -19,11 +19,11 @@ class PostgresUtil:
         获取PostgreSQL链接
         :return:
         """
-        host = os.getenv("PG_HOST", "127.0.0.1")
+        host = os.getenv("PG_HOST", os.getenv("DBHOST", "postgres"))
         port = int(os.getenv("PG_PORT", "5432"))
-        user = os.getenv("PG_USER", "postgres")
-        password = os.getenv("PG_PASSWORD", "123qweasdzxc")
-        database = os.getenv("PG_DATABASE", "shdata")
+        user = os.getenv("PG_USER", os.getenv("DBUSER", "postgres"))
+        password = os.getenv("PG_PASSWORD", os.getenv("DBPASSWORD", "123qweasdzxc"))
+        database = os.getenv("PG_DATABASE", os.getenv("DBDATABASE", "shdata"))
 
         conn = psycopg2.connect(
             host=host,
