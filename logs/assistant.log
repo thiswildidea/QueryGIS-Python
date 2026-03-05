@@ -1,5 +1,5 @@
-INFO     | 2026-03-04 13:14:19 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 13:14:20 | motd.py:148 | display() | 
+INFO     | 2026-03-05 08:24:58 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:25:00 | motd.py:148 | display() | 
   ┌────────────────────────────────────────────────────────────────────────┐
   │                             Sanic v24.12.0                             │
   │                    Goin' Fast @ http://0.0.0.0:8081                    │
@@ -14,29 +14,34 @@ INFO     | 2026-03-04 13:14:20 | motd.py:148 | display() |
   │ Build Fast. Run Fast. │                                                │
   └───────────────────────┴────────────────────────────────────────────────┘
 
-[33mWARNING[0m | 2026-03-04 13:14:20 | startup.py:700 | _helper() | [33mSanic is running in PRODUCTION mode. Consider using '--debug' or '--dev' while actively developing your application.[0m
-INFO     | 2026-03-04 13:14:21 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 13:14:23 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 13:14:23 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() | Sanic Extensions:
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > http 
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() | Sanic Extensions:
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > http 
-INFO     | 2026-03-04 13:14:24 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
-INFO     | 2026-03-04 13:14:24 | runners.py:182 | _run_server_forever() | Starting worker [25132]
-INFO     | 2026-03-04 13:14:25 | runners.py:182 | _run_server_forever() | Starting worker [17560]
-INFO     | 2026-03-04 13:14:58 | db_chat_api.py:28 | process_llm_out() | query param: {"thoughts":"用户想要查询徐汇区的犯罪记录。我们将从view_alarm_detail表中筛选出案发地点包含‘徐汇区’的数据，并按所属分局进行分组统计。由于问题没有具体要求数据展示方式，我们选择响应表格的方式来呈现结果。",
-"sql":"SELECT t.name ,st_asgeojson(t.geom) FROM district t  where t.name LIKE '%徐汇区%' LIMIT 50;",
-"type":"response_table",
-"status":"0"}
-INFO     | 2026-03-04 13:15:17 | postgres_util.py:240 | query_ex() | query_sql: SELECT t.name ,st_asgeojson(t.geom) FROM district t  where t.name LIKE '%徐汇区%' LIMIT 50;
-INFO     | 2026-03-04 14:36:39 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 14:36:40 | motd.py:148 | display() | 
+[33mWARNING[0m | 2026-03-05 08:25:00 | startup.py:700 | _helper() | [33mSanic is running in PRODUCTION mode. Consider using '--debug' or '--dev' while actively developing your application.[0m
+INFO     | 2026-03-05 08:25:01 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:25:03 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:25:03 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() | Sanic Extensions:
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > http 
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() | Sanic Extensions:
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > http 
+INFO     | 2026-03-05 08:25:04 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
+INFO     | 2026-03-05 08:25:04 | runners.py:182 | _run_server_forever() | Starting worker [17644]
+INFO     | 2026-03-05 08:25:04 | runners.py:182 | _run_server_forever() | Starting worker [27796]
+INFO     | 2026-03-05 08:26:00 | db_chat_api.py:54 | execute_sql() | Constructed SQL query: SELECT t.name, st_asgeojson(t.geom) as geometry FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
+INFO     | 2026-03-05 08:26:00 | postgres_util.py:240 | query_ex() | query_sql: SELECT t.name, st_asgeojson(t.geom) as geometry FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
+INFO     | 2026-03-05 08:26:50 | coordinate_transform_api.py:24 | transform_coordinate() | 坐标转换参数: x=0, y=0, coordtran_type=SH2K_WGS1984BLH
+ERROR    | 2026-03-05 08:26:50 | coordinate_transform_service.py:44 | execute_coordinate_transform() | 坐标转换结果格式错误: <querygis.shcoordtran.COOR_XYZ.COOR_XYZ object at 0x000001648A616A80>
+ERROR    | 2026-03-05 08:26:50 | coordinate_transform_service.py:59 | execute_coordinate_transform() | 坐标转换失败: MyException.__init__() takes 2 positional arguments but 3 were given
+ERROR    | 2026-03-05 08:26:50 | coordinate_transform_api.py:29 | transform_coordinate() | 坐标转换错误: MyException.__init__() takes 2 positional arguments but 3 were given
+INFO     | 2026-03-05 08:27:05 | coordinate_transform_api.py:24 | transform_coordinate() | 坐标转换参数: x=0, y=0, coordtran_type=SH2K_WGS1984BLH
+ERROR    | 2026-03-05 08:28:16 | coordinate_transform_service.py:44 | execute_coordinate_transform() | 坐标转换结果格式错误: <querygis.shcoordtran.COOR_XYZ.COOR_XYZ object at 0x000001648A6169F0>
+ERROR    | 2026-03-05 08:28:16 | coordinate_transform_service.py:59 | execute_coordinate_transform() | 坐标转换失败: MyException.__init__() takes 2 positional arguments but 3 were given
+ERROR    | 2026-03-05 08:28:16 | coordinate_transform_api.py:29 | transform_coordinate() | 坐标转换错误: MyException.__init__() takes 2 positional arguments but 3 were given
+INFO     | 2026-03-05 08:31:44 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:31:45 | motd.py:148 | display() | 
   ┌────────────────────────────────────────────────────────────────────────┐
   │                             Sanic v24.12.0                             │
   │                    Goin' Fast @ http://0.0.0.0:8081                    │
@@ -51,26 +56,21 @@ INFO     | 2026-03-04 14:36:40 | motd.py:148 | display() |
   │ Build Fast. Run Fast. │                                                │
   └───────────────────────┴────────────────────────────────────────────────┘
 
-[33mWARNING[0m | 2026-03-04 14:36:40 | startup.py:700 | _helper() | [33mSanic is running in PRODUCTION mode. Consider using '--debug' or '--dev' while actively developing your application.[0m
-INFO     | 2026-03-04 14:36:41 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 14:36:43 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 14:36:43 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() | Sanic Extensions:
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > http 
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() | Sanic Extensions:
-INFO     | 2026-03-04 14:36:44 | runners.py:182 | _run_server_forever() | Starting worker [4656]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > http 
-INFO     | 2026-03-04 14:36:44 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
-INFO     | 2026-03-04 14:36:45 | runners.py:182 | _run_server_forever() | Starting worker [17676]
-ERROR    | 2026-03-04 14:37:46 | db_chat_api.py:64 | execute_sql() | Error executing SQL: cannot access local variable 'sql' where it is not associated with a value
-INFO     | 2026-03-04 14:38:34 | db_chat_api.py:54 | execute_sql() | Constructed SQL query: SELECT t.name, st_area(t.geom) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
-INFO     | 2026-03-04 14:38:34 | postgres_util.py:240 | query_ex() | query_sql: SELECT t.name, st_area(t.geom) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
-INFO     | 2026-03-04 14:38:50 | db_chat_api.py:54 | execute_sql() | Constructed SQL query: SELECT t.name, st_astext(ST_Centroid(t.geom)) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
-INFO     | 2026-03-04 14:38:50 | postgres_util.py:240 | query_ex() | query_sql: SELECT t.name, st_astext(ST_Centroid(t.geom)) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
-INFO     | 2026-03-04 14:39:02 | db_chat_api.py:54 | execute_sql() | Constructed SQL query: SELECT t.name, st_asgeojson(t.geom) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
-INFO     | 2026-03-04 14:39:02 | postgres_util.py:240 | query_ex() | query_sql: SELECT t.name, st_asgeojson(t.geom) FROM district t WHERE t.name LIKE '%徐汇区%' LIMIT 10;
+[33mWARNING[0m | 2026-03-05 08:31:45 | startup.py:700 | _helper() | [33mSanic is running in PRODUCTION mode. Consider using '--debug' or '--dev' while actively developing your application.[0m
+INFO     | 2026-03-05 08:31:46 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:31:48 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:31:48 | load_env.py:19 | load_env() | ====当前配置文件是:.env.dev====
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() | Sanic Extensions:
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > http 
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() | Sanic Extensions:
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > injection [0 dependencies; 0 constants]
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > openapi [http://0.0.0.0:8081/docs]
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > http 
+INFO     | 2026-03-05 08:31:49 | bootstrap.py:123 | _display() |   > templating [jinja2==3.1.4]
+INFO     | 2026-03-05 08:31:49 | runners.py:182 | _run_server_forever() | Starting worker [27552]
+INFO     | 2026-03-05 08:31:49 | runners.py:182 | _run_server_forever() | Starting worker [10464]
+INFO     | 2026-03-05 08:32:44 | coordinate_transform_api.py:24 | transform_coordinate() | 坐标转换参数: x=0, y=0, coordtran_type=SH2K_WGS1984BLH
+INFO     | 2026-03-05 08:33:30 | coordinate_transform_api.py:24 | transform_coordinate() | 坐标转换参数: x=121.46715255700458, y=31.235441883603723, coordtran_type=WGS84BLH_SH2KPXYZ
